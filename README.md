@@ -1,0 +1,6 @@
+# thinkingorb
+
+```swift
+
+swift run
+```
